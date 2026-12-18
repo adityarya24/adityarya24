@@ -1,31 +1,20 @@
-<img src="header.svg" alt="Aditya Arya: café, then trader, now I build tools for people who run AI coding agents" width="100%" />
+### Aditya Arya
 
-I ran a café, then traded the markets. These days I run AI coding agents all day, on my laptop and a VPS, and build the tools I wish they came with.
+Independent developer in India. Used to run a café and trade markets; now I build software full-time at [Yuvaan Labs](https://yuvaanlabs.com), mostly desktop tools for coding agents, MCP servers, and small systems utilities.
 
-**Working on now**
+#### Products
 
-<img align="right" width="230" src="https://adityarya.dev/assets/agent-notch-demo.webp" alt="Agent Notch showing quota rings and a hover card on a Windows desktop" />
+- **[Agent Notch](https://yuvaanlabs.com/agent-notch/)**: live usage quota for Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode in a slim edge notch. Free open-source build on Windows ([source](https://github.com/adityarya24/agent-notch)); Pro on Windows and macOS.
+- **[Hivelane](https://yuvaanlabs.com/hivelane/)**: local-first coordinator for coding agents across git worktrees, with shared memory and handoff when a seat hits its limit. Windows, macOS, and Linux.
+- **[VedPatrika](https://vedpatrika.in)**: bilingual Hindi/English Vedic astrology site and PDF reports, powered by my open-source Swiss Ephemeris engine ([astro-skill](https://github.com/adityarya24/astro-skill)).
 
-- **[Agent Notch](https://yuvaanlabs.com/agent-notch/)**: live quota for Claude Code, Codex, Gemini, Cursor, Grok and OpenCode in a slim notch, so you see the limit coming. Free and [open source](https://github.com/adityarya24/agent-notch); Pro adds click-to-terminal and a taskbar mode. Windows today, macOS planned.
-- **[Hivelane](https://yuvaanlabs.com/hivelane/)**: routes tasks to Claude Code, Codex or Cursor, hands the work on when an agent hits its limit and keeps one shared memory. 7-day trial, no card. It grew out of [MindSync](https://github.com/adityarya24/mindsync-ai), now archived.
-- **[VedPatrika](https://vedpatrika.in)**: a Hindi-first Vedic astrology product. The math runs on my own open-source engine, [astro-skill](https://github.com/adityarya24/astro-skill).
+#### Open source & tools
 
-**Other things I've built**
+- **[car-home](https://github.com/adityarya24/car-home)**: 2,700-line plain Java home screen for Android car boxes (live Maps, steering-wheel voice, kids mode, no Gradle or third-party libraries).
+- **[grounded-or-not](https://github.com/adityarya24/grounded-or-not)**: deterministic zero-dependency Python checker that verifies short support answers against policy text.
+- **[gws-marketing](https://github.com/adityarya24/gws-marketing)**: MCP server for Google Search Console, GA4, and Gmail with draft-first approval.
+- **[trading-mcp-server](https://github.com/adityarya24/trading-mcp-server)**: Indian market data, morning briefs, and trade journal over MCP.
 
-- [gws-marketing](https://github.com/adityarya24/gws-marketing): an MCP server that gives agents Search Console, GA4 and Gmail, with drafts you approve before anything sends
-- [trading-mcp-server](https://github.com/adityarya24/trading-mcp-server): Indian market data, morning briefs and a trade journal for an AI analyst
-- [file-organizer](https://github.com/adityarya24/file-organizer): keeps Downloads and Desktop tidy in the background, with undo
+---
 
-**Shipping log**
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=adityarya24&hide_border=true&background=00000000&ring=f5a524&fire=f5a524&currStreakNum=a9a59b&sideNums=a9a59b&currStreakLabel=f5a524&sideLabels=8b949e&dates=8b949e" alt="GitHub contribution streak" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityarya24/adityarya24/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityarya24/adityarya24/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/adityarya24/adityarya24/output/github-contribution-grid-snake.svg" />
-</picture>
-
-**Say hi**: [adityarya.dev](https://adityarya.dev) · [@adityarya_ai](https://x.com/adityarya_ai) · [LinkedIn](https://www.linkedin.com/in/adityaryawork/) · [book a call](https://cal.com/adityarya24/project-discussion)
+[adityarya.dev](https://adityarya.dev) · [yuvaanlabs.com](https://yuvaanlabs.com) · [X](https://x.com/adityarya_ai) · [LinkedIn](https://www.linkedin.com/in/adityaryawork/) · [Cal](https://cal.com/adityarya24/project-discussion)
